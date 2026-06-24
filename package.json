@@ -1,0 +1,12 @@
+{
+  "name": "static-file-server",
+  "version": "1.0.0",
+  "description": "A static file server built with pure Node.js - no frameworks",
+  "main": "static.js",
+  "scripts": {
+    "start": "node static.js"
+  },
+  "keywords": ["nodejs", "static-server", "http"],
+  "author": "Shovon Ahmed",
+  "license": "MIT"
+}
